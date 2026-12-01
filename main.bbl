@@ -95,7 +95,6 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Advances in {Neural} {Information} {Processing} {Systems}}
       \field{title}{Bayesian {Optimization} of {Function} {Networks}}
       \field{volume}{34}
       \field{year}{2021}
@@ -592,6 +591,52 @@
       \field{edition}{2}
       \field{title}{Statistical power analysis for the behavioral sciences}
       \field{year}{1988}
+    \endentry
+    \entry{deb_efficient_2000}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b11d1da0cc2920eef235d484e6b858ef}{%
+           family={Deb},
+           familyi={D\bibinitperiod},
+           given={Kalyanmoy},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{fullhash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{fullhashraw}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{bibnamehash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{authorbibnamehash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{authornamehash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{authorfullhash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{authorfullhashraw}{b11d1da0cc2920eef235d484e6b858ef}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{00457825}
+      \field{journaltitle}{Computer Methods in Applied Mechanics and Engineering}
+      \field{month}{6}
+      \field{number}{2-4}
+      \field{title}{An efficient constraint handling method for genetic algorithms}
+      \field{volume}{186}
+      \field{year}{2000}
+      \field{pages}{311\bibrangedash 338}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1016/S0045-7825(99)00389-8
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S0045782599003898
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S0045782599003898
+      \endverb
     \endentry
     \entry{derrac_practical_2011}{article}{}{}
       \name{author}{4}{}{%
@@ -2915,7 +2960,6 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Advances in {Neural} {Information} {Processing} {Systems}}
       \field{title}{A {Unified} {Approach} to {Interpreting} {Model} {Predictions}}
       \field{volume}{30}
       \field{year}{2017}
@@ -3256,6 +3300,59 @@
       \field{journaltitle}{Advances in {Neural} {Information} {Processing} {Systems} 36 ({Datasets} and {Benchmarks} {Track})}
       \field{title}{When {Do} {Neural} {Nets} {Outperform} {Boosted} {Trees} on {Tabular} {Data}?}
       \field{year}{2023}
+    \endentry
+    \entry{meyer_predicting_2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ea4cf49f7927ab044e101d44246fab4a}{%
+           family={Meyer},
+           familyi={M\bibinitperiod},
+           given={Hanna},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=422fc79d05d5bcdcc598a0a7c6f95159}{%
+           family={Pebesma},
+           familyi={P\bibinitperiod},
+           given={Edzer},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{fullhash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{fullhashraw}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{bibnamehash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{authorbibnamehash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{authornamehash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{authorfullhash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{authorfullhashraw}{dbfa773ecb2660312369deb02ee338bd}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{2041-210X, 2041-210X}
+      \field{journaltitle}{Methods in Ecology and Evolution}
+      \field{month}{9}
+      \field{number}{9}
+      \field{shorttitle}{Predicting into unknown space?}
+      \field{title}{Predicting into unknown space? {Estimating} the area of applicability of spatial prediction models}
+      \field{volume}{12}
+      \field{year}{2021}
+      \field{pages}{1620\bibrangedash 1633}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1111/2041-210X.13650
+      \endverb
+      \verb{urlraw}
+      \verb https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13650
+      \endverb
+      \verb{url}
+      \verb https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13650
+      \endverb
     \endentry
     \entry{murphy_force_2026}{article}{}{}
       \name{author}{4}{}{%
@@ -4881,7 +4978,6 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Advances in {Neural} {Information} {Processing} {Systems}}
       \field{title}{Bayesian {Optimization} of {Function} {Networks}}
       \field{volume}{34}
       \field{year}{2021}
@@ -5378,6 +5474,52 @@
       \field{edition}{2}
       \field{title}{Statistical power analysis for the behavioral sciences}
       \field{year}{1988}
+    \endentry
+    \entry{deb_efficient_2000}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b11d1da0cc2920eef235d484e6b858ef}{%
+           family={Deb},
+           familyi={D\bibinitperiod},
+           given={Kalyanmoy},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{fullhash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{fullhashraw}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{bibnamehash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{authorbibnamehash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{authornamehash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{authorfullhash}{b11d1da0cc2920eef235d484e6b858ef}
+      \strng{authorfullhashraw}{b11d1da0cc2920eef235d484e6b858ef}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{00457825}
+      \field{journaltitle}{Computer Methods in Applied Mechanics and Engineering}
+      \field{month}{6}
+      \field{number}{2-4}
+      \field{title}{An efficient constraint handling method for genetic algorithms}
+      \field{volume}{186}
+      \field{year}{2000}
+      \field{pages}{311\bibrangedash 338}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1016/S0045-7825(99)00389-8
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S0045782599003898
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S0045782599003898
+      \endverb
     \endentry
     \entry{derrac_practical_2011}{article}{}{}
       \name{author}{4}{}{%
@@ -7789,7 +7931,6 @@
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{Advances in {Neural} {Information} {Processing} {Systems}}
       \field{title}{A {Unified} {Approach} to {Interpreting} {Model} {Predictions}}
       \field{volume}{30}
       \field{year}{2017}
@@ -8042,6 +8183,59 @@
       \field{journaltitle}{Advances in {Neural} {Information} {Processing} {Systems} 36 ({Datasets} and {Benchmarks} {Track})}
       \field{title}{When {Do} {Neural} {Nets} {Outperform} {Boosted} {Trees} on {Tabular} {Data}?}
       \field{year}{2023}
+    \endentry
+    \entry{meyer_predicting_2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ea4cf49f7927ab044e101d44246fab4a}{%
+           family={Meyer},
+           familyi={M\bibinitperiod},
+           given={Hanna},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=422fc79d05d5bcdcc598a0a7c6f95159}{%
+           family={Pebesma},
+           familyi={P\bibinitperiod},
+           given={Edzer},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{fullhash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{fullhashraw}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{bibnamehash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{authorbibnamehash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{authornamehash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{authorfullhash}{dbfa773ecb2660312369deb02ee338bd}
+      \strng{authorfullhashraw}{dbfa773ecb2660312369deb02ee338bd}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{2041-210X, 2041-210X}
+      \field{journaltitle}{Methods in Ecology and Evolution}
+      \field{month}{9}
+      \field{number}{9}
+      \field{shorttitle}{Predicting into unknown space?}
+      \field{title}{Predicting into unknown space? {Estimating} the area of applicability of spatial prediction models}
+      \field{volume}{12}
+      \field{year}{2021}
+      \field{pages}{1620\bibrangedash 1633}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1111/2041-210X.13650
+      \endverb
+      \verb{urlraw}
+      \verb https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13650
+      \endverb
+      \verb{url}
+      \verb https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13650
+      \endverb
     \endentry
     \entry{murphy_force_2026}{article}{}{}
       \name{author}{4}{}{%
