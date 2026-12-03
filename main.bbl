@@ -943,6 +943,59 @@
       \verb 10.1016/S0001-4575(01)00056-2
       \endverb
     \endentry
+    \entry{goel_ensemble_2007}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=14fedb7df2d5f15ba942a307bc17975d}{%
+           family={Goel},
+           familyi={G\bibinitperiod},
+           given={Tushar},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=13489fe106344e803b89af024b23b17a}{%
+           family={Haftka},
+           familyi={H\bibinitperiod},
+           given={Raphael\bibnamedelima T.},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38453c00acba596f2344e4480f6f4925}{%
+           family={Shyy},
+           familyi={S\bibinitperiod},
+           given={Wei},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=58d056f44ba658b103128e297b7712a7}{%
+           family={Queipo},
+           familyi={Q\bibinitperiod},
+           given={Nestor\bibnamedelima V.},
+           giveni={N\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{75b779aeef3c93109d2825dac3b9a5bf}
+      \strng{fullhash}{4b945d0bb439466bd8379b73608a4deb}
+      \strng{fullhashraw}{4b945d0bb439466bd8379b73608a4deb}
+      \strng{bibnamehash}{4b945d0bb439466bd8379b73608a4deb}
+      \strng{authorbibnamehash}{4b945d0bb439466bd8379b73608a4deb}
+      \strng{authornamehash}{75b779aeef3c93109d2825dac3b9a5bf}
+      \strng{authorfullhash}{4b945d0bb439466bd8379b73608a4deb}
+      \strng{authorfullhashraw}{4b945d0bb439466bd8379b73608a4deb}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Structural and Multidisciplinary Optimization}
+      \field{number}{3}
+      \field{title}{Ensemble of surrogates}
+      \field{volume}{33}
+      \field{year}{2007}
+      \field{pages}{199\bibrangedash 216}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1007/s00158-006-0051-9
+      \endverb
+    \endentry
     \entry{grinsztajn_why_2022}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=3cbce71ea99fefab28b3a1f15c56086e}{%
@@ -1609,6 +1662,53 @@
       \field{year}{1979}
       \field{pages}{65\bibrangedash 70}
       \range{pages}{6}
+    \endentry
+    \entry{ivkovic_probability_2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5cda04ce6ac73f2578938adca6d4992b}{%
+           family={Ivković},
+           familyi={I\bibinitperiod},
+           given={Nikola},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eaa9f9c5bb160ca74ca771cc02584969}{%
+           family={Kudelić},
+           familyi={K\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=254edfb69de028c3d0ca8c6fabec15f3}{%
+           family={Črepinšek},
+           familyi={Č\bibinitperiod},
+           given={Matej},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ea7e107195fe000a2cfea05f0da8006f}
+      \strng{fullhash}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \strng{fullhashraw}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \strng{bibnamehash}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \strng{authorbibnamehash}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \strng{authornamehash}{ea7e107195fe000a2cfea05f0da8006f}
+      \strng{authorfullhash}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \strng{authorfullhashraw}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematics}
+      \field{number}{22}
+      \field{title}{Probability and Certainty in the Performance of Evolutionary and Swarm Optimization Algorithms}
+      \field{volume}{10}
+      \field{year}{2022}
+      \field{pages}{4364}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/math10224364
+      \endverb
     \endentry
     \entry{jin_surrogate-assisted_2011}{article}{}{}
       \name{author}{1}{}{%
@@ -5826,6 +5926,59 @@
       \verb 10.1016/S0001-4575(01)00056-2
       \endverb
     \endentry
+    \entry{goel_ensemble_2007}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=14fedb7df2d5f15ba942a307bc17975d}{%
+           family={Goel},
+           familyi={G\bibinitperiod},
+           given={Tushar},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=13489fe106344e803b89af024b23b17a}{%
+           family={Haftka},
+           familyi={H\bibinitperiod},
+           given={Raphael\bibnamedelima T.},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=38453c00acba596f2344e4480f6f4925}{%
+           family={Shyy},
+           familyi={S\bibinitperiod},
+           given={Wei},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=58d056f44ba658b103128e297b7712a7}{%
+           family={Queipo},
+           familyi={Q\bibinitperiod},
+           given={Nestor\bibnamedelima V.},
+           giveni={N\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{75b779aeef3c93109d2825dac3b9a5bf}
+      \strng{fullhash}{4b945d0bb439466bd8379b73608a4deb}
+      \strng{fullhashraw}{4b945d0bb439466bd8379b73608a4deb}
+      \strng{bibnamehash}{4b945d0bb439466bd8379b73608a4deb}
+      \strng{authorbibnamehash}{4b945d0bb439466bd8379b73608a4deb}
+      \strng{authornamehash}{75b779aeef3c93109d2825dac3b9a5bf}
+      \strng{authorfullhash}{4b945d0bb439466bd8379b73608a4deb}
+      \strng{authorfullhashraw}{4b945d0bb439466bd8379b73608a4deb}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Structural and Multidisciplinary Optimization}
+      \field{number}{3}
+      \field{title}{Ensemble of surrogates}
+      \field{volume}{33}
+      \field{year}{2007}
+      \field{pages}{199\bibrangedash 216}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1007/s00158-006-0051-9
+      \endverb
+    \endentry
     \entry{grinsztajn_why_2022}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=3cbce71ea99fefab28b3a1f15c56086e}{%
@@ -6492,6 +6645,53 @@
       \field{year}{1979}
       \field{pages}{65\bibrangedash 70}
       \range{pages}{6}
+    \endentry
+    \entry{ivkovic_probability_2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5cda04ce6ac73f2578938adca6d4992b}{%
+           family={Ivković},
+           familyi={I\bibinitperiod},
+           given={Nikola},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eaa9f9c5bb160ca74ca771cc02584969}{%
+           family={Kudelić},
+           familyi={K\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=254edfb69de028c3d0ca8c6fabec15f3}{%
+           family={Črepinšek},
+           familyi={Č\bibinitperiod},
+           given={Matej},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ea7e107195fe000a2cfea05f0da8006f}
+      \strng{fullhash}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \strng{fullhashraw}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \strng{bibnamehash}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \strng{authorbibnamehash}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \strng{authornamehash}{ea7e107195fe000a2cfea05f0da8006f}
+      \strng{authorfullhash}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \strng{authorfullhashraw}{4c3c7a9dd9fdaefdd172ff3676e44846}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematics}
+      \field{number}{22}
+      \field{title}{Probability and Certainty in the Performance of Evolutionary and Swarm Optimization Algorithms}
+      \field{volume}{10}
+      \field{year}{2022}
+      \field{pages}{4364}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/math10224364
+      \endverb
     \endentry
     \entry{jin_surrogate-assisted_2011}{article}{}{}
       \name{author}{1}{}{%
