@@ -400,6 +400,8 @@ Driver-input channel statistics (10) & Maximum and mean brake; maximum and mean 
 \end{tabularx}
 \end{table}
 
+A brake event requires the brake pedal, so brake length, brake duration, and trail-braking duration are set to zero in every microsector row in which the maximum brake value is zero. In the main dataset, 312 of the 826 rows of microsector 19 (Str 0-1 (Start)), a straight on which the pedal is not pressed in 92\% of laps, carry a brake length and brake duration although the pedal is never pressed; in 88\% of these rows the values are identical to those of the same lap's microsector 1 (Str 0-1 (End)). A further 49 rows in other microsectors are affected, for a total of 361 rows. The rule is applied before lap filtering, to the main dataset and to the external test laps.
+
 For the GA, every candidate is min--max scaled to $[0, 1]$ using its minimum and maximum in each microsector over the training laps. The scaling parameters are kept so that optimized values can be decoded back to their original units.
 
 \subsubsection{5. Consistency of the Measurements}
