@@ -330,7 +330,14 @@ The study uses two datasets: a main dataset from \textcite{hojaji_ai-enabled_202
 
 \subsubsection{1. Main Dataset}
 
-The main dataset is the segment-level behavioral dataset published as supplementary material with \textcite{hojaji_ai-enabled_2024} under a Creative Commons CC BY 4.0 license. It holds 826 laps from 166 drivers in Assetto Corsa Competizione (ACC), all driving the McLaren 720S GT3 at Brands Hatch, recorded between October 2022 and January 2023. All drivers used the same track, vehicle setup, and game setup \parencite{hojaji_ai-enabled_2024}. Each lap is divided into 19 microsectors: 9 corners and 10 straights, with the start/finish straight split into its start and end parts. For each microsector, the dataset gives its time, seven summary statistics (minimum, maximum, mean, start, end, change, and standard deviation) for each telemetry channel, and eight driver-input KPIs: brake length, brake duration, trail-braking duration, throttle duration, throttle application speed, throttle release, peak steering value, and time to peak steering. Entry and exit speeds are read directly from the start and end values of the speed channel; the entry speed of each microsector equals the exit speed of the previous one. Drivers contributed between 1 and 8 laps each (median 5).
+The main dataset is the segment-level behavioral dataset published as supplementary material with \textcite{hojaji_ai-enabled_2024} under a Creative Commons CC BY 4.0 license. It holds 826 laps from 166 drivers in Assetto Corsa Competizione (ACC), all driving the McLaren 720S GT3 at Brands Hatch, recorded between October 2022 and January 2023. All drivers used the same track, vehicle setup, and game setup \parencite{hojaji_ai-enabled_2024}. Each lap is divided into 19 microsectors: 9 corners and 10 straights, with the start/finish straight split into its start and end parts (Figure~\ref{fig:brands-hatch}). For each microsector, the dataset gives its time, seven summary statistics (minimum, maximum, mean, start, end, change, and standard deviation) for each telemetry channel, and eight driver-input KPIs: brake length, brake duration, trail-braking duration, throttle duration, throttle application speed, throttle release, peak steering value, and time to peak steering. Entry and exit speeds are read directly from the start and end values of the speed channel; the entry speed of each microsector equals the exit speed of the previous one. Drivers contributed between 1 and 8 laps each (median 5).
+
+\begin{figure}[htbp]
+\centering
+\caption{Brands Hatch Grand Prix circuit divided into 19 microsectors: 10 straights (S1--S10) and 9 turns (T1--T9), with boundaries in meters of lap distance. Reprinted from \textcite[Fig.~2]{hojaji_ai-enabled_2024}, CC BY 4.0.}
+\label{fig:brands-hatch}
+\includegraphics[width=0.8\linewidth]{brands_hatch_microsectors.jpg}
+\end{figure}
 
 \subsubsection{2. External Test Set}
 
