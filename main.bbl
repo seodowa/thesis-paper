@@ -213,15 +213,13 @@
       \strng{authorfullhashraw}{eee8e2e43a97b3201401d66f0f3b3b5c}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
+      \field{labeldatesource}{nodate}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Artificial Intelligence Review}
       \field{title}{A comparative analysis of gradient boosting algorithms}
       \field{volume}{54}
-      \field{year}{2021}
       \field{pages}{1937\bibrangedash 1967}
       \range{pages}{31}
       \verb{doi}
@@ -5196,15 +5194,13 @@
       \strng{authorfullhashraw}{eee8e2e43a97b3201401d66f0f3b3b5c}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
+      \field{labeldatesource}{nodate}
       \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Artificial Intelligence Review}
       \field{title}{A comparative analysis of gradient boosting algorithms}
       \field{volume}{54}
-      \field{year}{2021}
       \field{pages}{1937\bibrangedash 1967}
       \range{pages}{31}
       \verb{doi}

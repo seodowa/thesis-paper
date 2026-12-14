@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.3)  14 DEC 2026 21:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.3)  14 DEC 2026 22:01
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1355,10 +1355,16 @@ e 290.
 (pdftex.def)             Requested size: 311.86746pt x 552.83969pt.
  [23
 
-] [24 <./Frameworks_Baseline_vs_Proposed.png (PNG copy)>] [25] [26] [27] [28] [
-29] [30]
+] [24 <./Frameworks_Baseline_vs_Proposed.png (PNG copy)>] [25] [26]
+<brands_hatch_microsectors.jpg, id=714, 342.5598pt x 249.47604pt>
+File: brands_hatch_microsectors.jpg Graphic file (type jpg)
+<use brands_hatch_microsectors.jpg>
+Package pdftex.def Info: brands_hatch_microsectors.jpg  used on input line 339.
+
+(pdftex.def)             Requested size: 375.80544pt x 273.70883pt.
+ [27 <./brands_hatch_microsectors.jpg>] [28] [29] [30]
 LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 4
-13.
+20.
 
 (/usr/share/texlive/texmf-dist/tex/latex/lm/t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
@@ -1377,16 +1383,16 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 364B2D9F35A34CADB7F0487CB334755F;15347.
+(rerunfilecheck)             Checksum: 7B2756E626F5FB6F09D64F3D4CDB522D;15347.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 35263 strings out of 468489
- 676069 string characters out of 5440514
- 1601082 words of memory out of 6000000
- 63357 multiletter control sequences out of 15000+600000
+ 35272 strings out of 468489
+ 676355 string characters out of 5440514
+ 1601325 words of memory out of 6000000
+ 63365 multiletter control sequences out of 15000+600000
  697719 words of font info for 98 fonts, out of 8000000 for 9000
  430 hyphenation exceptions out of 8191
  99i,13n,118p,1932b,5237s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1404,10 +1410,10 @@ ist/fonts/type1/public/lm/lmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1
 /public/lm/lmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/lm/lmtt1
 2.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10
 .pfb>
-Output written on main.pdf (59 pages, 979938 bytes).
+Output written on main.pdf (59 pages, 1330600 bytes).
 PDF statistics:
- 1159 PDF objects out of 1200 (max. 8388607)
- 1028 compressed objects within 11 object streams
- 266 named destinations out of 1000 (max. 500000)
- 618 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1163 PDF objects out of 1200 (max. 8388607)
+ 1031 compressed objects within 11 object streams
+ 267 named destinations out of 1000 (max. 500000)
+ 623 words of extra memory for PDF output out of 10000 (max. 10000000)
 
